@@ -1,3 +1,11 @@
+# Public browser demo
+
+The [résumé link](https://somitkothari06-ops.github.io/stride/) uses GitHub Pages and the existing Stride study desk. The browser runs the example and checks predictions locally. There is no server, account storage or model key on Pages. Optional dictation uses the visitor’s browser. The public branch contains only the contents of `outputs/pages`.
+
+Run `npm ci` and `sh showcase/build.sh` from the repository root to rebuild the site. Preview that directory with a static file server before updating the `gh-pages` branch. Publish the compiled site only. Keep private material and environment files out of that branch.
+
+The original server went offline in November 2026. The following instructions describe that deployment for historical reference.
+
 # Current Devlab runtime
 
 Public preview: https://stride-213-239-171-145.sslip.io. The same existing server also supports the team's private local preview. It uses the existing code-server container without modifying code-server on port 8080. Stride listens on container port 3000; the local preview reaches it through the existing SSH tunnel.

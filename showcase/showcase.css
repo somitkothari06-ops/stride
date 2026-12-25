@@ -1,0 +1,23 @@
+@font-face{font-family:'Plus Jakarta Sans';src:url('./plus-jakarta-sans.ttf') format('truetype');font-display:swap}
+:root{
+ --theme-bg:#e7eff2;--theme-surface:#fbfdfe;--theme-ink:#21333d;--theme-muted:#526772;
+ --theme-line:#bdcdd4;--theme-hero:#354f5e;--theme-cta:#e1e9bd;--theme-ctaInk:#263827;
+}
+body,h1,h2,h3,p{margin:0}
+body{font:14px/1.5 'Plus Jakarta Sans',sans-serif;background:var(--theme-bg);color:var(--theme-ink)}
+button,input,textarea{font:inherit;color:inherit}
+a{text-decoration:none}
+.site-header,.site-header nav,.practice-actions {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.site-brand{font-weight:800;letter-spacing:-.065em;line-height:1}
+.site-header nav{margin-left:auto;font-weight:700}
+.site-header nav a:hover{text-decoration:underline}
+.site-header .pd-button{font-size:13px;min-height:36px;padding:9px 16px}
+.pd-pip #prediction{display:block;width:100%;border:1px solid var(--pd-line);border-radius:6px;background:white;padding:10px;margin:6px 0 12px}
+.pd-pip .mic-note,.pd-pip .voice-status{font-size:12px;line-height:1.5;margin:12px 0 6px}
+.pd-pip .voice-button{background:var(--pd-surface);border:1px solid var(--pd-line);border-radius:6px;padding:7px 11px;display:inline-flex;align-items:center;gap:7px;font-size:13px}
+.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+@media(max-width:760px){
+ .personal-desktop .site-header nav{display:flex;gap:14px}
+ .personal-desktop .site-header .pd-button{display:none}
+ .practice-actions{flex-wrap:wrap}
+}

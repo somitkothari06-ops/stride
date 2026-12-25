@@ -6,19 +6,16 @@ Your notes. Your ideas. Your next move.
 
 A personal desktop for second- and third-year CS/engineering students: learn from college files, turn a concept into a chosen project, try code, keep the work and return to a useful next step.
 
-- **[Live application](https://stride-213-239-171-145.sslip.io/)**
-- **[Isolated judge demo](https://stride-213-239-171-145.sslip.io/demo)** — Riya's illustrative month, with 20 sample study sessions, project files, chats and a build. Each visitor gets a separate copy. Sample history is not real login telemetry or verified achievement.
+- **[Try Stride in your browser](https://somitkothari06-ops.github.io/stride/)** — edit and run a page replacement algorithm, then predict which page leaves memory next. Type your answer or use browser dictation.
+- **[Watch the original hackathon walkthrough](https://www.youtube.com/watch?v=4q3pUB_ZLMs)** — see the complete study workspace and AI tutoring features.
 - **[NVIDIA × Nebius runtime evidence](docs/NVIDIA-NEBIUS.md)**
 - **[Implementation status and limits](docs/STATUS.md)**
 
-## For judges
+## Try the browser demo
 
-1. Open the [judge demo](https://stride-213-239-171-145.sslip.io/demo) and choose **Step into Riya’s workspace**. No account or shared password is required.
-2. Open **Coursework**, **My Build** and **Pip** from the dock. Run the JavaScript example or save an attempt and request feedback.
-3. Ask Pip: **What project did I choose a month ago, and what was the unresolved question in that first saved thought?** Inspect the dated source it uses.
-4. Open **Journal → My progress** for the sample month and downloadable artifacts. Use Settings to personalise the desktop.
+Open **Course notes** for an example of how an operating system chooses what to remove from memory. **Run the example** to see which page moves out. Change the code, try the next page or open **Pip** to check your prediction.
 
-New AI requests use the connected services. The preloaded history and conversations are labelled samples. Leaving the demo restores your previous workspace. Private college files used during testing are not bundled into a new judge copy; upload your own file to test document reading.
+The public demo runs in the browser with built-in practice questions. It needs no login, model key or paid server. Dictation is optional and uses your browser’s speech service. The original hackathon server is offline. For the full Next.js workspace, follow the setup below and open `/demo` to explore the sample student’s account locally. Live tutoring and file processing require the server.
 
 ## What works
 

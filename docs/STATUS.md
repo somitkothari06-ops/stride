@@ -1,3 +1,7 @@
+# Public demo · browser edition
+
+The public study desk now runs from GitHub Pages. It reuses the notes, JavaScript runner and speech input with local feedback for a page replacement exercise. The original hosted workspace is offline.
+
 # Stride — implementation status
 
 ## Judge demo month — October 30 submission release
